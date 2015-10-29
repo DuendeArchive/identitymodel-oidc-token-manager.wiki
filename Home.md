@@ -26,7 +26,7 @@ The OidcTokenManager constructor requires a settings object as a parameter. The 
  * load_user_profile (boolean, default: `true`): Should additional identity data be loaded from `userinfo_endpoint` to populate `profile`.
  * persist (boolean, default: `true`): Flag if the tokens should be persisted in the `store`.
  * store ([Storage](http://www.w3.org/TR/webstorage/#storage), default: `window.localStorage`): Storage for properties (see below).
- * persistKey (string, default: ``): Key used for `store`.
+ * persistKey (string, default: `TokenManager.token`): Key used for `store`.
  * request_state_store ([Storage](http://www.w3.org/TR/webstorage/#storage), default: `window.localStorage`): Location to store OIDC request state. It's recommended to not change this, as some versions of IE don't allow `sessionStorage` to survive cross origin redirects.
  * request_state_key (string, default: `'OidcClient.request_state'`): Key used for `request_state_store`.
  * silent_redirect_uri (string)
